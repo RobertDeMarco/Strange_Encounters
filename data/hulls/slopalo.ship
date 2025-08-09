@@ -1,0 +1,134 @@
+{
+    "hullName": "Slopalo",
+    "hullId": "slopalo",
+    "hullSize": "DESTROYER",
+    "style": "HIGH_TECH",
+    "spriteName": "graphics/ships/buffalo_substandard_MK_2.png",
+    "height": 150,
+    "width": 100,
+    "center": [
+        50, 75
+    ],
+    "collisionRadius": 80,
+    "coversColor": "",
+    "shieldCenter": [
+        0, 0
+    ],
+    "shieldRadius": 85,
+    "viewOffset": 0,
+    "builtInMods": [
+        "civgrade",
+        "expanded_cargo_holds"
+    ],
+    "builtInWings": [],
+    "builtInModules": null,
+    "weaponSlots": [
+        {
+            "id": "WS 000",
+            "size": "SMALL",
+            "type": "UNIVERSAL",
+            "mount": "TURRET",
+            "arc": 240,
+            "angle": 0,
+            "locations": [
+                      57,        0
+            ]
+        }
+    ],
+    "engineSlots": [
+        {
+            "location": [
+                -70, 24.5
+            ],
+            "length": 10,
+            "width": 2,
+            "angle": 180,
+            "contrailSize": 12,
+            "style": "LOW_TECH"
+        },
+        {
+            "location": [
+                -70, -24.5
+            ],
+            "length": 10,
+            "width": 2,
+            "angle": 180,
+            "contrailSize": 12,
+            "style": "LOW_TECH"
+        },
+        {
+            "location": [
+                -71, 15.5
+            ],
+            "length": 10,
+            "width": 2,
+            "angle": 180,
+            "contrailSize": 12,
+            "style": "LOW_TECH"
+        },
+        {
+            "location": [
+                -71, -15.5
+            ],
+            "length": 10,
+            "width": 2,
+            "angle": 180,
+            "contrailSize": 12,
+            "style": "LOW_TECH"
+        },
+        {
+            "location": [
+                -72, 6.5
+            ],
+            "length": 10,
+            "width": 2,
+            "angle": 180,
+            "contrailSize": 12,
+            "style": "LOW_TECH"
+        },
+        {
+            "location": [
+                -72, -6.5
+            ],
+            "length": 10,
+            "width": 2,
+            "angle": 180,
+            "contrailSize": 12,
+            "style": "LOW_TECH"
+        }
+    ],
+    "bounds": [
+           -60.5,        4,
+             -71,      4.5,
+             -69,     27.5,
+             -60,     27.5,
+           -52.5,     28.5,
+        
+           -49.5,       34,
+           -37.5,     37.5,
+             -30,       45,
+            -2.5,       45,
+               7,     47.5,
+        
+            41.5,     47.5,
+              54,       41,
+            72.5,        4,
+            72.5,       -4,
+              54,      -41,
+        
+            41.5,    -47.5,
+               7,    -47.5,
+            -2.5,      -45,
+             -30,      -45,
+           -37.5,    -37.5,
+        
+           -49.5,      -34,
+           -52.5,    -28.5,
+             -60,    -27.5,
+             -69,    -27.5,
+             -71,     -4.5,
+        
+           -60.5,       -4
+    # 26 points total.
+    ]
+}
